@@ -1,5 +1,3 @@
-def dot_product(x, y):
-    total = 0.0
-    for a, b in zip(x, y):
-        total += a * b
-    return total
+import numpy as np 
+def dot_product(x,y):
+    return float(np.dot(x,y))
